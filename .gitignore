@@ -1,0 +1,11 @@
+.venv/
+.idea/
+__pycache__/
+.DS_Store
+
+# Forensic evidence and generated outputs
+*.csv
+*.mbox
+*.ad1
+evidence/
+exports/
